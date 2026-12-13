@@ -12,14 +12,14 @@ Folder Structure:
 ##Software
 
 ###Better Computer use:
-Winc           ::更快的文本编辑
-Rustyfiles     ::文件浏览器 
-Listary        ::文件搜索
-GhostDownloader::下载器
-Qbittorent     ::磁力下载
-ManicTime      ::软件时间管理
-Wgesture       ::鼠标手势
-Snipaste       ::截屏 ~我考虑换一个更好的更2026的软件~
+Winc             ::  更快的文本编辑
+Rustyfiles       ::  文件浏览器 
+Listary          ::  文件搜索
+GhostDownloader  ::  下载器
+Qbittorent       ::  磁力下载
+ManicTime        ::  软件时间管理
+Wgesture         ::  鼠标手势
+Snipaste         ::  截屏 ~我考虑换一个更好的更2026的软件~
 
 Margin For Bilibili web patch.
 
